@@ -1,2 +1,2 @@
 # servidor
-servidor proprio de minecraft
+servidor codespace
